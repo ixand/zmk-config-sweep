@@ -92,6 +92,12 @@
             bindings = <&lt 6 DEL>;
             key-positions = <18 17>;
         };
+
+        gaming_toggle {
+            bindings = <&tog 7>;
+            key-positions = <20 21>;
+            layers = <0>;
+        };
     };
 
     keymap {
@@ -157,6 +163,15 @@
 &bt BT_CLR_ALL  &trans         &bt BT_PRV     &bt BT_NXT     &bt BT_CLR       &trans  &trans  &none   &none   &trans
 &bt BT_DISC 0   &bt BT_DISC 1  &bt BT_DISC 2  &bt BT_DISC 3  &bt BT_DISC 4    &trans  &trans  &trans  &trans  &trans
                                               &trans         &trans           &trans  &trans
+            >;
+        };
+
+        gaming {
+            bindings = <
+&kp Q      &kp W      &kp E      &kp R      &kp T      &kp Y      &kp U  &kp I      &kp O    &kp P
+&kp A      &kp S      &kp D      &kp F      &kp G      &kp H      &kp J  &kp K      &kp L    &kp SEMICOLON
+&kp Z      &kp X      &kp C      &kp V      &kp B      &kp N      &kp M  &kp COMMA  &kp DOT  &kp FSLH
+                                 &kp LCTRL  &kp SPACE  &kp LSHFT  &tog 7
             >;
         };
     };
